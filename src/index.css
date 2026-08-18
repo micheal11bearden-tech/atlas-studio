@@ -1,0 +1,101 @@
+@import "tailwindcss";
+
+@theme {
+	--color-panel: #1e1e1e;
+	--color-panel-elevated: #252526;
+	--color-sidebar: #1b1c22;
+	--color-sidebar-end: #17181d;
+	--color-sidebar-border: #101216;
+	--color-sidebar-text: #9aa3b2;
+	--color-sidebar-hover: #242a33;
+	--color-sidebar-active-start: #1d2a3a;
+	--color-sidebar-active-end: #222733;
+	--color-accent: #0078d4;
+	--color-accent-soft: #5aa7ff;
+	--color-brand: #f4d08a;
+	--color-border: #3e3e3e;
+	--color-border-strong: #52525b;
+	--color-card: #2a2a2a;
+	--color-text-primary: #ffffff;
+	--color-text-secondary: #dddddd;
+	--color-text-muted: #888888;
+	--color-text-tertiary: #94a3b8;
+	--color-slate-hint: #64748b;
+}
+
+:root[data-theme="light"] {
+	--color-panel: #f8f7f5;
+	--color-panel-elevated: #f0eeeb;
+	--color-card: #ffffff;
+	--color-border: #d4cfc7;
+	--color-border-strong: #b8b2a8;
+	--color-text-primary: #1a1a1a;
+	--color-text-secondary: #3a3836;
+	--color-text-muted: #8a8580;
+	--color-text-tertiary: #5a5450;
+	--color-slate-hint: #7a756e;
+	--color-accent: #0066cc;
+	--color-accent-soft: #0055aa;
+	--color-brand: #b08830;
+}
+
+html[data-theme-ready] *,
+html[data-theme-ready] *::before,
+html[data-theme-ready] *::after {
+	transition: background-color 150ms ease, color 150ms ease, border-color 150ms ease;
+}
+
+html, body, #root {
+	margin: 0;
+	padding: 0;
+	height: 100%;
+	overflow: hidden;
+	color-scheme: dark light;
+	background-color: var(--color-panel);
+	color: var(--color-text-primary);
+	font-family: "Segoe UI", system-ui, -apple-system, sans-serif;
+	-webkit-font-smoothing: antialiased;
+}
+
+::-webkit-scrollbar {
+	width: 8px;
+}
+
+::-webkit-scrollbar-track {
+	background: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+	background: var(--color-border);
+	border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+	background: var(--color-border-strong);
+}
+
+input[type="range"] {
+	appearance: none;
+	height: 4px;
+	background: var(--color-border);
+	border-radius: 2px;
+	outline: none;
+}
+
+input[type="range"]::-webkit-slider-thumb {
+	appearance: none;
+	width: 14px;
+	height: 14px;
+	border-radius: 50%;
+	background: var(--color-accent);
+	cursor: pointer;
+}
+
+input[type="range"]::-webkit-slider-thumb:hover {
+	background: var(--color-accent-soft);
+}
+
+@keyframes captionFadeIn {
+	from { opacity: 0; transform: translateY(6px); }
+	to { opacity: 1; transform: translateY(0); }
+}

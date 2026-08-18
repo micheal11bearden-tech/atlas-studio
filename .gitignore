@@ -1,0 +1,18 @@
+node_modules/
+dist/
+dist-electron/
+release/
+build/
+*.log
+.env
+.env.*
+.playwright-mcp/
+src-tauri/
+tests/e2e/shots/
+
+# --- Bundled media & samples (omitted from the public repo) ---
+uploads/
+assets/*.wav
+**/*.sf2
+*.mp4
+*.mov

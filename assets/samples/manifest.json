@@ -1,0 +1,1952 @@
+[
+	{
+		"file": "drums/808-Kick-soft.wav",
+		"name": "808 Kick (soft)",
+		"category": "kick",
+		"packName": "808 Kit",
+		"tags": [
+			"808",
+			"kick",
+			"soft"
+		]
+	},
+	{
+		"file": "drums/808-Kick-med.wav",
+		"name": "808 Kick (med)",
+		"category": "kick",
+		"packName": "808 Kit",
+		"tags": [
+			"808",
+			"kick",
+			"med"
+		]
+	},
+	{
+		"file": "drums/808-Kick-hard.wav",
+		"name": "808 Kick (hard)",
+		"category": "kick",
+		"packName": "808 Kit",
+		"tags": [
+			"808",
+			"kick",
+			"hard"
+		]
+	},
+	{
+		"file": "drums/808-Snare-soft.wav",
+		"name": "808 Snare (soft)",
+		"category": "snare",
+		"packName": "808 Kit",
+		"tags": [
+			"808",
+			"snare",
+			"soft"
+		]
+	},
+	{
+		"file": "drums/808-Snare-med.wav",
+		"name": "808 Snare (med)",
+		"category": "snare",
+		"packName": "808 Kit",
+		"tags": [
+			"808",
+			"snare",
+			"med"
+		]
+	},
+	{
+		"file": "drums/808-Snare-hard.wav",
+		"name": "808 Snare (hard)",
+		"category": "snare",
+		"packName": "808 Kit",
+		"tags": [
+			"808",
+			"snare",
+			"hard"
+		]
+	},
+	{
+		"file": "drums/808-HiHat-soft.wav",
+		"name": "808 HiHat (soft)",
+		"category": "hihat",
+		"packName": "808 Kit",
+		"tags": [
+			"808",
+			"hihat",
+			"soft"
+		]
+	},
+	{
+		"file": "drums/808-HiHat-med.wav",
+		"name": "808 HiHat (med)",
+		"category": "hihat",
+		"packName": "808 Kit",
+		"tags": [
+			"808",
+			"hihat",
+			"med"
+		]
+	},
+	{
+		"file": "drums/808-HiHat-hard.wav",
+		"name": "808 HiHat (hard)",
+		"category": "hihat",
+		"packName": "808 Kit",
+		"tags": [
+			"808",
+			"hihat",
+			"hard"
+		]
+	},
+	{
+		"file": "drums/808-Clap-soft.wav",
+		"name": "808 Clap (soft)",
+		"category": "clap",
+		"packName": "808 Kit",
+		"tags": [
+			"808",
+			"clap",
+			"soft"
+		]
+	},
+	{
+		"file": "drums/808-Clap-med.wav",
+		"name": "808 Clap (med)",
+		"category": "clap",
+		"packName": "808 Kit",
+		"tags": [
+			"808",
+			"clap",
+			"med"
+		]
+	},
+	{
+		"file": "drums/808-Clap-hard.wav",
+		"name": "808 Clap (hard)",
+		"category": "clap",
+		"packName": "808 Kit",
+		"tags": [
+			"808",
+			"clap",
+			"hard"
+		]
+	},
+	{
+		"file": "drums/808-Tom-soft.wav",
+		"name": "808 Tom (soft)",
+		"category": "perc",
+		"packName": "808 Kit",
+		"tags": [
+			"808",
+			"tom",
+			"soft"
+		]
+	},
+	{
+		"file": "drums/808-Tom-med.wav",
+		"name": "808 Tom (med)",
+		"category": "perc",
+		"packName": "808 Kit",
+		"tags": [
+			"808",
+			"tom",
+			"med"
+		]
+	},
+	{
+		"file": "drums/808-Tom-hard.wav",
+		"name": "808 Tom (hard)",
+		"category": "perc",
+		"packName": "808 Kit",
+		"tags": [
+			"808",
+			"tom",
+			"hard"
+		]
+	},
+	{
+		"file": "drums/808-Crash-soft.wav",
+		"name": "808 Crash (soft)",
+		"category": "perc",
+		"packName": "808 Kit",
+		"tags": [
+			"808",
+			"crash",
+			"soft"
+		]
+	},
+	{
+		"file": "drums/808-Crash-med.wav",
+		"name": "808 Crash (med)",
+		"category": "perc",
+		"packName": "808 Kit",
+		"tags": [
+			"808",
+			"crash",
+			"med"
+		]
+	},
+	{
+		"file": "drums/808-Crash-hard.wav",
+		"name": "808 Crash (hard)",
+		"category": "perc",
+		"packName": "808 Kit",
+		"tags": [
+			"808",
+			"crash",
+			"hard"
+		]
+	},
+	{
+		"file": "drums/808-Ride-soft.wav",
+		"name": "808 Ride (soft)",
+		"category": "perc",
+		"packName": "808 Kit",
+		"tags": [
+			"808",
+			"ride",
+			"soft"
+		]
+	},
+	{
+		"file": "drums/808-Ride-med.wav",
+		"name": "808 Ride (med)",
+		"category": "perc",
+		"packName": "808 Kit",
+		"tags": [
+			"808",
+			"ride",
+			"med"
+		]
+	},
+	{
+		"file": "drums/808-Ride-hard.wav",
+		"name": "808 Ride (hard)",
+		"category": "perc",
+		"packName": "808 Kit",
+		"tags": [
+			"808",
+			"ride",
+			"hard"
+		]
+	},
+	{
+		"file": "drums/808-Perc-soft.wav",
+		"name": "808 Perc (soft)",
+		"category": "perc",
+		"packName": "808 Kit",
+		"tags": [
+			"808",
+			"perc",
+			"soft"
+		]
+	},
+	{
+		"file": "drums/808-Perc-med.wav",
+		"name": "808 Perc (med)",
+		"category": "perc",
+		"packName": "808 Kit",
+		"tags": [
+			"808",
+			"perc",
+			"med"
+		]
+	},
+	{
+		"file": "drums/808-Perc-hard.wav",
+		"name": "808 Perc (hard)",
+		"category": "perc",
+		"packName": "808 Kit",
+		"tags": [
+			"808",
+			"perc",
+			"hard"
+		]
+	},
+	{
+		"file": "drums/Trap-Kick-soft.wav",
+		"name": "Trap Kick (soft)",
+		"category": "kick",
+		"packName": "Trap Kit",
+		"tags": [
+			"trap",
+			"kick",
+			"soft"
+		]
+	},
+	{
+		"file": "drums/Trap-Kick-med.wav",
+		"name": "Trap Kick (med)",
+		"category": "kick",
+		"packName": "Trap Kit",
+		"tags": [
+			"trap",
+			"kick",
+			"med"
+		]
+	},
+	{
+		"file": "drums/Trap-Kick-hard.wav",
+		"name": "Trap Kick (hard)",
+		"category": "kick",
+		"packName": "Trap Kit",
+		"tags": [
+			"trap",
+			"kick",
+			"hard"
+		]
+	},
+	{
+		"file": "drums/Trap-Snare-soft.wav",
+		"name": "Trap Snare (soft)",
+		"category": "snare",
+		"packName": "Trap Kit",
+		"tags": [
+			"trap",
+			"snare",
+			"soft"
+		]
+	},
+	{
+		"file": "drums/Trap-Snare-med.wav",
+		"name": "Trap Snare (med)",
+		"category": "snare",
+		"packName": "Trap Kit",
+		"tags": [
+			"trap",
+			"snare",
+			"med"
+		]
+	},
+	{
+		"file": "drums/Trap-Snare-hard.wav",
+		"name": "Trap Snare (hard)",
+		"category": "snare",
+		"packName": "Trap Kit",
+		"tags": [
+			"trap",
+			"snare",
+			"hard"
+		]
+	},
+	{
+		"file": "drums/Trap-HiHat-soft.wav",
+		"name": "Trap HiHat (soft)",
+		"category": "hihat",
+		"packName": "Trap Kit",
+		"tags": [
+			"trap",
+			"hihat",
+			"soft"
+		]
+	},
+	{
+		"file": "drums/Trap-HiHat-med.wav",
+		"name": "Trap HiHat (med)",
+		"category": "hihat",
+		"packName": "Trap Kit",
+		"tags": [
+			"trap",
+			"hihat",
+			"med"
+		]
+	},
+	{
+		"file": "drums/Trap-HiHat-hard.wav",
+		"name": "Trap HiHat (hard)",
+		"category": "hihat",
+		"packName": "Trap Kit",
+		"tags": [
+			"trap",
+			"hihat",
+			"hard"
+		]
+	},
+	{
+		"file": "drums/Trap-Clap-soft.wav",
+		"name": "Trap Clap (soft)",
+		"category": "clap",
+		"packName": "Trap Kit",
+		"tags": [
+			"trap",
+			"clap",
+			"soft"
+		]
+	},
+	{
+		"file": "drums/Trap-Clap-med.wav",
+		"name": "Trap Clap (med)",
+		"category": "clap",
+		"packName": "Trap Kit",
+		"tags": [
+			"trap",
+			"clap",
+			"med"
+		]
+	},
+	{
+		"file": "drums/Trap-Clap-hard.wav",
+		"name": "Trap Clap (hard)",
+		"category": "clap",
+		"packName": "Trap Kit",
+		"tags": [
+			"trap",
+			"clap",
+			"hard"
+		]
+	},
+	{
+		"file": "drums/Trap-Tom-soft.wav",
+		"name": "Trap Tom (soft)",
+		"category": "perc",
+		"packName": "Trap Kit",
+		"tags": [
+			"trap",
+			"tom",
+			"soft"
+		]
+	},
+	{
+		"file": "drums/Trap-Tom-med.wav",
+		"name": "Trap Tom (med)",
+		"category": "perc",
+		"packName": "Trap Kit",
+		"tags": [
+			"trap",
+			"tom",
+			"med"
+		]
+	},
+	{
+		"file": "drums/Trap-Tom-hard.wav",
+		"name": "Trap Tom (hard)",
+		"category": "perc",
+		"packName": "Trap Kit",
+		"tags": [
+			"trap",
+			"tom",
+			"hard"
+		]
+	},
+	{
+		"file": "drums/Trap-Crash-soft.wav",
+		"name": "Trap Crash (soft)",
+		"category": "perc",
+		"packName": "Trap Kit",
+		"tags": [
+			"trap",
+			"crash",
+			"soft"
+		]
+	},
+	{
+		"file": "drums/Trap-Crash-med.wav",
+		"name": "Trap Crash (med)",
+		"category": "perc",
+		"packName": "Trap Kit",
+		"tags": [
+			"trap",
+			"crash",
+			"med"
+		]
+	},
+	{
+		"file": "drums/Trap-Crash-hard.wav",
+		"name": "Trap Crash (hard)",
+		"category": "perc",
+		"packName": "Trap Kit",
+		"tags": [
+			"trap",
+			"crash",
+			"hard"
+		]
+	},
+	{
+		"file": "drums/Trap-Ride-soft.wav",
+		"name": "Trap Ride (soft)",
+		"category": "perc",
+		"packName": "Trap Kit",
+		"tags": [
+			"trap",
+			"ride",
+			"soft"
+		]
+	},
+	{
+		"file": "drums/Trap-Ride-med.wav",
+		"name": "Trap Ride (med)",
+		"category": "perc",
+		"packName": "Trap Kit",
+		"tags": [
+			"trap",
+			"ride",
+			"med"
+		]
+	},
+	{
+		"file": "drums/Trap-Ride-hard.wav",
+		"name": "Trap Ride (hard)",
+		"category": "perc",
+		"packName": "Trap Kit",
+		"tags": [
+			"trap",
+			"ride",
+			"hard"
+		]
+	},
+	{
+		"file": "drums/Trap-Perc-soft.wav",
+		"name": "Trap Perc (soft)",
+		"category": "perc",
+		"packName": "Trap Kit",
+		"tags": [
+			"trap",
+			"perc",
+			"soft"
+		]
+	},
+	{
+		"file": "drums/Trap-Perc-med.wav",
+		"name": "Trap Perc (med)",
+		"category": "perc",
+		"packName": "Trap Kit",
+		"tags": [
+			"trap",
+			"perc",
+			"med"
+		]
+	},
+	{
+		"file": "drums/Trap-Perc-hard.wav",
+		"name": "Trap Perc (hard)",
+		"category": "perc",
+		"packName": "Trap Kit",
+		"tags": [
+			"trap",
+			"perc",
+			"hard"
+		]
+	},
+	{
+		"file": "drums/LoFi-Kick-soft.wav",
+		"name": "LoFi Kick (soft)",
+		"category": "kick",
+		"packName": "LoFi Kit",
+		"tags": [
+			"lofi",
+			"kick",
+			"soft"
+		]
+	},
+	{
+		"file": "drums/LoFi-Kick-med.wav",
+		"name": "LoFi Kick (med)",
+		"category": "kick",
+		"packName": "LoFi Kit",
+		"tags": [
+			"lofi",
+			"kick",
+			"med"
+		]
+	},
+	{
+		"file": "drums/LoFi-Kick-hard.wav",
+		"name": "LoFi Kick (hard)",
+		"category": "kick",
+		"packName": "LoFi Kit",
+		"tags": [
+			"lofi",
+			"kick",
+			"hard"
+		]
+	},
+	{
+		"file": "drums/LoFi-Snare-soft.wav",
+		"name": "LoFi Snare (soft)",
+		"category": "snare",
+		"packName": "LoFi Kit",
+		"tags": [
+			"lofi",
+			"snare",
+			"soft"
+		]
+	},
+	{
+		"file": "drums/LoFi-Snare-med.wav",
+		"name": "LoFi Snare (med)",
+		"category": "snare",
+		"packName": "LoFi Kit",
+		"tags": [
+			"lofi",
+			"snare",
+			"med"
+		]
+	},
+	{
+		"file": "drums/LoFi-Snare-hard.wav",
+		"name": "LoFi Snare (hard)",
+		"category": "snare",
+		"packName": "LoFi Kit",
+		"tags": [
+			"lofi",
+			"snare",
+			"hard"
+		]
+	},
+	{
+		"file": "drums/LoFi-HiHat-soft.wav",
+		"name": "LoFi HiHat (soft)",
+		"category": "hihat",
+		"packName": "LoFi Kit",
+		"tags": [
+			"lofi",
+			"hihat",
+			"soft"
+		]
+	},
+	{
+		"file": "drums/LoFi-HiHat-med.wav",
+		"name": "LoFi HiHat (med)",
+		"category": "hihat",
+		"packName": "LoFi Kit",
+		"tags": [
+			"lofi",
+			"hihat",
+			"med"
+		]
+	},
+	{
+		"file": "drums/LoFi-HiHat-hard.wav",
+		"name": "LoFi HiHat (hard)",
+		"category": "hihat",
+		"packName": "LoFi Kit",
+		"tags": [
+			"lofi",
+			"hihat",
+			"hard"
+		]
+	},
+	{
+		"file": "drums/LoFi-Clap-soft.wav",
+		"name": "LoFi Clap (soft)",
+		"category": "clap",
+		"packName": "LoFi Kit",
+		"tags": [
+			"lofi",
+			"clap",
+			"soft"
+		]
+	},
+	{
+		"file": "drums/LoFi-Clap-med.wav",
+		"name": "LoFi Clap (med)",
+		"category": "clap",
+		"packName": "LoFi Kit",
+		"tags": [
+			"lofi",
+			"clap",
+			"med"
+		]
+	},
+	{
+		"file": "drums/LoFi-Clap-hard.wav",
+		"name": "LoFi Clap (hard)",
+		"category": "clap",
+		"packName": "LoFi Kit",
+		"tags": [
+			"lofi",
+			"clap",
+			"hard"
+		]
+	},
+	{
+		"file": "drums/LoFi-Tom-soft.wav",
+		"name": "LoFi Tom (soft)",
+		"category": "perc",
+		"packName": "LoFi Kit",
+		"tags": [
+			"lofi",
+			"tom",
+			"soft"
+		]
+	},
+	{
+		"file": "drums/LoFi-Tom-med.wav",
+		"name": "LoFi Tom (med)",
+		"category": "perc",
+		"packName": "LoFi Kit",
+		"tags": [
+			"lofi",
+			"tom",
+			"med"
+		]
+	},
+	{
+		"file": "drums/LoFi-Tom-hard.wav",
+		"name": "LoFi Tom (hard)",
+		"category": "perc",
+		"packName": "LoFi Kit",
+		"tags": [
+			"lofi",
+			"tom",
+			"hard"
+		]
+	},
+	{
+		"file": "drums/LoFi-Crash-soft.wav",
+		"name": "LoFi Crash (soft)",
+		"category": "perc",
+		"packName": "LoFi Kit",
+		"tags": [
+			"lofi",
+			"crash",
+			"soft"
+		]
+	},
+	{
+		"file": "drums/LoFi-Crash-med.wav",
+		"name": "LoFi Crash (med)",
+		"category": "perc",
+		"packName": "LoFi Kit",
+		"tags": [
+			"lofi",
+			"crash",
+			"med"
+		]
+	},
+	{
+		"file": "drums/LoFi-Crash-hard.wav",
+		"name": "LoFi Crash (hard)",
+		"category": "perc",
+		"packName": "LoFi Kit",
+		"tags": [
+			"lofi",
+			"crash",
+			"hard"
+		]
+	},
+	{
+		"file": "drums/LoFi-Ride-soft.wav",
+		"name": "LoFi Ride (soft)",
+		"category": "perc",
+		"packName": "LoFi Kit",
+		"tags": [
+			"lofi",
+			"ride",
+			"soft"
+		]
+	},
+	{
+		"file": "drums/LoFi-Ride-med.wav",
+		"name": "LoFi Ride (med)",
+		"category": "perc",
+		"packName": "LoFi Kit",
+		"tags": [
+			"lofi",
+			"ride",
+			"med"
+		]
+	},
+	{
+		"file": "drums/LoFi-Ride-hard.wav",
+		"name": "LoFi Ride (hard)",
+		"category": "perc",
+		"packName": "LoFi Kit",
+		"tags": [
+			"lofi",
+			"ride",
+			"hard"
+		]
+	},
+	{
+		"file": "drums/LoFi-Perc-soft.wav",
+		"name": "LoFi Perc (soft)",
+		"category": "perc",
+		"packName": "LoFi Kit",
+		"tags": [
+			"lofi",
+			"perc",
+			"soft"
+		]
+	},
+	{
+		"file": "drums/LoFi-Perc-med.wav",
+		"name": "LoFi Perc (med)",
+		"category": "perc",
+		"packName": "LoFi Kit",
+		"tags": [
+			"lofi",
+			"perc",
+			"med"
+		]
+	},
+	{
+		"file": "drums/LoFi-Perc-hard.wav",
+		"name": "LoFi Perc (hard)",
+		"category": "perc",
+		"packName": "LoFi Kit",
+		"tags": [
+			"lofi",
+			"perc",
+			"hard"
+		]
+	},
+	{
+		"file": "drums/Acoustic-Kick-soft.wav",
+		"name": "Acoustic Kick (soft)",
+		"category": "kick",
+		"packName": "Acoustic Kit",
+		"tags": [
+			"acoustic",
+			"kick",
+			"soft"
+		]
+	},
+	{
+		"file": "drums/Acoustic-Kick-med.wav",
+		"name": "Acoustic Kick (med)",
+		"category": "kick",
+		"packName": "Acoustic Kit",
+		"tags": [
+			"acoustic",
+			"kick",
+			"med"
+		]
+	},
+	{
+		"file": "drums/Acoustic-Kick-hard.wav",
+		"name": "Acoustic Kick (hard)",
+		"category": "kick",
+		"packName": "Acoustic Kit",
+		"tags": [
+			"acoustic",
+			"kick",
+			"hard"
+		]
+	},
+	{
+		"file": "drums/Acoustic-Snare-soft.wav",
+		"name": "Acoustic Snare (soft)",
+		"category": "snare",
+		"packName": "Acoustic Kit",
+		"tags": [
+			"acoustic",
+			"snare",
+			"soft"
+		]
+	},
+	{
+		"file": "drums/Acoustic-Snare-med.wav",
+		"name": "Acoustic Snare (med)",
+		"category": "snare",
+		"packName": "Acoustic Kit",
+		"tags": [
+			"acoustic",
+			"snare",
+			"med"
+		]
+	},
+	{
+		"file": "drums/Acoustic-Snare-hard.wav",
+		"name": "Acoustic Snare (hard)",
+		"category": "snare",
+		"packName": "Acoustic Kit",
+		"tags": [
+			"acoustic",
+			"snare",
+			"hard"
+		]
+	},
+	{
+		"file": "drums/Acoustic-HiHat-soft.wav",
+		"name": "Acoustic HiHat (soft)",
+		"category": "hihat",
+		"packName": "Acoustic Kit",
+		"tags": [
+			"acoustic",
+			"hihat",
+			"soft"
+		]
+	},
+	{
+		"file": "drums/Acoustic-HiHat-med.wav",
+		"name": "Acoustic HiHat (med)",
+		"category": "hihat",
+		"packName": "Acoustic Kit",
+		"tags": [
+			"acoustic",
+			"hihat",
+			"med"
+		]
+	},
+	{
+		"file": "drums/Acoustic-HiHat-hard.wav",
+		"name": "Acoustic HiHat (hard)",
+		"category": "hihat",
+		"packName": "Acoustic Kit",
+		"tags": [
+			"acoustic",
+			"hihat",
+			"hard"
+		]
+	},
+	{
+		"file": "drums/Acoustic-Clap-soft.wav",
+		"name": "Acoustic Clap (soft)",
+		"category": "clap",
+		"packName": "Acoustic Kit",
+		"tags": [
+			"acoustic",
+			"clap",
+			"soft"
+		]
+	},
+	{
+		"file": "drums/Acoustic-Clap-med.wav",
+		"name": "Acoustic Clap (med)",
+		"category": "clap",
+		"packName": "Acoustic Kit",
+		"tags": [
+			"acoustic",
+			"clap",
+			"med"
+		]
+	},
+	{
+		"file": "drums/Acoustic-Clap-hard.wav",
+		"name": "Acoustic Clap (hard)",
+		"category": "clap",
+		"packName": "Acoustic Kit",
+		"tags": [
+			"acoustic",
+			"clap",
+			"hard"
+		]
+	},
+	{
+		"file": "drums/Acoustic-Tom-soft.wav",
+		"name": "Acoustic Tom (soft)",
+		"category": "perc",
+		"packName": "Acoustic Kit",
+		"tags": [
+			"acoustic",
+			"tom",
+			"soft"
+		]
+	},
+	{
+		"file": "drums/Acoustic-Tom-med.wav",
+		"name": "Acoustic Tom (med)",
+		"category": "perc",
+		"packName": "Acoustic Kit",
+		"tags": [
+			"acoustic",
+			"tom",
+			"med"
+		]
+	},
+	{
+		"file": "drums/Acoustic-Tom-hard.wav",
+		"name": "Acoustic Tom (hard)",
+		"category": "perc",
+		"packName": "Acoustic Kit",
+		"tags": [
+			"acoustic",
+			"tom",
+			"hard"
+		]
+	},
+	{
+		"file": "drums/Acoustic-Crash-soft.wav",
+		"name": "Acoustic Crash (soft)",
+		"category": "perc",
+		"packName": "Acoustic Kit",
+		"tags": [
+			"acoustic",
+			"crash",
+			"soft"
+		]
+	},
+	{
+		"file": "drums/Acoustic-Crash-med.wav",
+		"name": "Acoustic Crash (med)",
+		"category": "perc",
+		"packName": "Acoustic Kit",
+		"tags": [
+			"acoustic",
+			"crash",
+			"med"
+		]
+	},
+	{
+		"file": "drums/Acoustic-Crash-hard.wav",
+		"name": "Acoustic Crash (hard)",
+		"category": "perc",
+		"packName": "Acoustic Kit",
+		"tags": [
+			"acoustic",
+			"crash",
+			"hard"
+		]
+	},
+	{
+		"file": "drums/Acoustic-Ride-soft.wav",
+		"name": "Acoustic Ride (soft)",
+		"category": "perc",
+		"packName": "Acoustic Kit",
+		"tags": [
+			"acoustic",
+			"ride",
+			"soft"
+		]
+	},
+	{
+		"file": "drums/Acoustic-Ride-med.wav",
+		"name": "Acoustic Ride (med)",
+		"category": "perc",
+		"packName": "Acoustic Kit",
+		"tags": [
+			"acoustic",
+			"ride",
+			"med"
+		]
+	},
+	{
+		"file": "drums/Acoustic-Ride-hard.wav",
+		"name": "Acoustic Ride (hard)",
+		"category": "perc",
+		"packName": "Acoustic Kit",
+		"tags": [
+			"acoustic",
+			"ride",
+			"hard"
+		]
+	},
+	{
+		"file": "drums/Acoustic-Perc-soft.wav",
+		"name": "Acoustic Perc (soft)",
+		"category": "perc",
+		"packName": "Acoustic Kit",
+		"tags": [
+			"acoustic",
+			"perc",
+			"soft"
+		]
+	},
+	{
+		"file": "drums/Acoustic-Perc-med.wav",
+		"name": "Acoustic Perc (med)",
+		"category": "perc",
+		"packName": "Acoustic Kit",
+		"tags": [
+			"acoustic",
+			"perc",
+			"med"
+		]
+	},
+	{
+		"file": "drums/Acoustic-Perc-hard.wav",
+		"name": "Acoustic Perc (hard)",
+		"category": "perc",
+		"packName": "Acoustic Kit",
+		"tags": [
+			"acoustic",
+			"perc",
+			"hard"
+		]
+	},
+	{
+		"file": "drums/Electronic-Kick-soft.wav",
+		"name": "Electronic Kick (soft)",
+		"category": "kick",
+		"packName": "Electronic Kit",
+		"tags": [
+			"electronic",
+			"kick",
+			"soft"
+		]
+	},
+	{
+		"file": "drums/Electronic-Kick-med.wav",
+		"name": "Electronic Kick (med)",
+		"category": "kick",
+		"packName": "Electronic Kit",
+		"tags": [
+			"electronic",
+			"kick",
+			"med"
+		]
+	},
+	{
+		"file": "drums/Electronic-Kick-hard.wav",
+		"name": "Electronic Kick (hard)",
+		"category": "kick",
+		"packName": "Electronic Kit",
+		"tags": [
+			"electronic",
+			"kick",
+			"hard"
+		]
+	},
+	{
+		"file": "drums/Electronic-Snare-soft.wav",
+		"name": "Electronic Snare (soft)",
+		"category": "snare",
+		"packName": "Electronic Kit",
+		"tags": [
+			"electronic",
+			"snare",
+			"soft"
+		]
+	},
+	{
+		"file": "drums/Electronic-Snare-med.wav",
+		"name": "Electronic Snare (med)",
+		"category": "snare",
+		"packName": "Electronic Kit",
+		"tags": [
+			"electronic",
+			"snare",
+			"med"
+		]
+	},
+	{
+		"file": "drums/Electronic-Snare-hard.wav",
+		"name": "Electronic Snare (hard)",
+		"category": "snare",
+		"packName": "Electronic Kit",
+		"tags": [
+			"electronic",
+			"snare",
+			"hard"
+		]
+	},
+	{
+		"file": "drums/Electronic-HiHat-soft.wav",
+		"name": "Electronic HiHat (soft)",
+		"category": "hihat",
+		"packName": "Electronic Kit",
+		"tags": [
+			"electronic",
+			"hihat",
+			"soft"
+		]
+	},
+	{
+		"file": "drums/Electronic-HiHat-med.wav",
+		"name": "Electronic HiHat (med)",
+		"category": "hihat",
+		"packName": "Electronic Kit",
+		"tags": [
+			"electronic",
+			"hihat",
+			"med"
+		]
+	},
+	{
+		"file": "drums/Electronic-HiHat-hard.wav",
+		"name": "Electronic HiHat (hard)",
+		"category": "hihat",
+		"packName": "Electronic Kit",
+		"tags": [
+			"electronic",
+			"hihat",
+			"hard"
+		]
+	},
+	{
+		"file": "drums/Electronic-Clap-soft.wav",
+		"name": "Electronic Clap (soft)",
+		"category": "clap",
+		"packName": "Electronic Kit",
+		"tags": [
+			"electronic",
+			"clap",
+			"soft"
+		]
+	},
+	{
+		"file": "drums/Electronic-Clap-med.wav",
+		"name": "Electronic Clap (med)",
+		"category": "clap",
+		"packName": "Electronic Kit",
+		"tags": [
+			"electronic",
+			"clap",
+			"med"
+		]
+	},
+	{
+		"file": "drums/Electronic-Clap-hard.wav",
+		"name": "Electronic Clap (hard)",
+		"category": "clap",
+		"packName": "Electronic Kit",
+		"tags": [
+			"electronic",
+			"clap",
+			"hard"
+		]
+	},
+	{
+		"file": "drums/Electronic-Tom-soft.wav",
+		"name": "Electronic Tom (soft)",
+		"category": "perc",
+		"packName": "Electronic Kit",
+		"tags": [
+			"electronic",
+			"tom",
+			"soft"
+		]
+	},
+	{
+		"file": "drums/Electronic-Tom-med.wav",
+		"name": "Electronic Tom (med)",
+		"category": "perc",
+		"packName": "Electronic Kit",
+		"tags": [
+			"electronic",
+			"tom",
+			"med"
+		]
+	},
+	{
+		"file": "drums/Electronic-Tom-hard.wav",
+		"name": "Electronic Tom (hard)",
+		"category": "perc",
+		"packName": "Electronic Kit",
+		"tags": [
+			"electronic",
+			"tom",
+			"hard"
+		]
+	},
+	{
+		"file": "drums/Electronic-Crash-soft.wav",
+		"name": "Electronic Crash (soft)",
+		"category": "perc",
+		"packName": "Electronic Kit",
+		"tags": [
+			"electronic",
+			"crash",
+			"soft"
+		]
+	},
+	{
+		"file": "drums/Electronic-Crash-med.wav",
+		"name": "Electronic Crash (med)",
+		"category": "perc",
+		"packName": "Electronic Kit",
+		"tags": [
+			"electronic",
+			"crash",
+			"med"
+		]
+	},
+	{
+		"file": "drums/Electronic-Crash-hard.wav",
+		"name": "Electronic Crash (hard)",
+		"category": "perc",
+		"packName": "Electronic Kit",
+		"tags": [
+			"electronic",
+			"crash",
+			"hard"
+		]
+	},
+	{
+		"file": "drums/Electronic-Ride-soft.wav",
+		"name": "Electronic Ride (soft)",
+		"category": "perc",
+		"packName": "Electronic Kit",
+		"tags": [
+			"electronic",
+			"ride",
+			"soft"
+		]
+	},
+	{
+		"file": "drums/Electronic-Ride-med.wav",
+		"name": "Electronic Ride (med)",
+		"category": "perc",
+		"packName": "Electronic Kit",
+		"tags": [
+			"electronic",
+			"ride",
+			"med"
+		]
+	},
+	{
+		"file": "drums/Electronic-Ride-hard.wav",
+		"name": "Electronic Ride (hard)",
+		"category": "perc",
+		"packName": "Electronic Kit",
+		"tags": [
+			"electronic",
+			"ride",
+			"hard"
+		]
+	},
+	{
+		"file": "drums/Electronic-Perc-soft.wav",
+		"name": "Electronic Perc (soft)",
+		"category": "perc",
+		"packName": "Electronic Kit",
+		"tags": [
+			"electronic",
+			"perc",
+			"soft"
+		]
+	},
+	{
+		"file": "drums/Electronic-Perc-med.wav",
+		"name": "Electronic Perc (med)",
+		"category": "perc",
+		"packName": "Electronic Kit",
+		"tags": [
+			"electronic",
+			"perc",
+			"med"
+		]
+	},
+	{
+		"file": "drums/Electronic-Perc-hard.wav",
+		"name": "Electronic Perc (hard)",
+		"category": "perc",
+		"packName": "Electronic Kit",
+		"tags": [
+			"electronic",
+			"perc",
+			"hard"
+		]
+	},
+	{
+		"file": "melodic/Sub-Bass-C2.wav",
+		"name": "Sub Bass C2",
+		"category": "bass",
+		"packName": "Factory Synths",
+		"tags": [
+			"sub bass",
+			"c2"
+		]
+	},
+	{
+		"file": "melodic/Acid-Bass-C2.wav",
+		"name": "Acid Bass C2",
+		"category": "bass",
+		"packName": "Factory Synths",
+		"tags": [
+			"acid bass",
+			"c2"
+		]
+	},
+	{
+		"file": "melodic/Acid-Bass-C3.wav",
+		"name": "Acid Bass C3",
+		"category": "bass",
+		"packName": "Factory Synths",
+		"tags": [
+			"acid bass",
+			"c3"
+		]
+	},
+	{
+		"file": "melodic/Reese-Bass-C2.wav",
+		"name": "Reese Bass C2",
+		"category": "bass",
+		"packName": "Factory Synths",
+		"tags": [
+			"reese bass",
+			"c2"
+		]
+	},
+	{
+		"file": "melodic/Pluck-Bass-C2.wav",
+		"name": "Pluck Bass C2",
+		"category": "bass",
+		"packName": "Factory Synths",
+		"tags": [
+			"pluck bass",
+			"c2"
+		]
+	},
+	{
+		"file": "melodic/Pluck-Bass-C3.wav",
+		"name": "Pluck Bass C3",
+		"category": "bass",
+		"packName": "Factory Synths",
+		"tags": [
+			"pluck bass",
+			"c3"
+		]
+	},
+	{
+		"file": "melodic/Saw-Lead-C4.wav",
+		"name": "Saw Lead C4",
+		"category": "synth",
+		"packName": "Factory Synths",
+		"tags": [
+			"saw lead",
+			"c4"
+		]
+	},
+	{
+		"file": "melodic/Saw-Lead-C5.wav",
+		"name": "Saw Lead C5",
+		"category": "synth",
+		"packName": "Factory Synths",
+		"tags": [
+			"saw lead",
+			"c5"
+		]
+	},
+	{
+		"file": "melodic/Square-Lead-C4.wav",
+		"name": "Square Lead C4",
+		"category": "synth",
+		"packName": "Factory Synths",
+		"tags": [
+			"square lead",
+			"c4"
+		]
+	},
+	{
+		"file": "melodic/Detuned-Lead-C4.wav",
+		"name": "Detuned Lead C4",
+		"category": "synth",
+		"packName": "Factory Synths",
+		"tags": [
+			"detuned lead",
+			"c4"
+		]
+	},
+	{
+		"file": "melodic/Detuned-Lead-C5.wav",
+		"name": "Detuned Lead C5",
+		"category": "synth",
+		"packName": "Factory Synths",
+		"tags": [
+			"detuned lead",
+			"c5"
+		]
+	},
+	{
+		"file": "melodic/Short-Pluck-C4.wav",
+		"name": "Short Pluck C4",
+		"category": "one-shot",
+		"packName": "Factory Synths",
+		"tags": [
+			"short pluck",
+			"c4"
+		]
+	},
+	{
+		"file": "melodic/Short-Pluck-C5.wav",
+		"name": "Short Pluck C5",
+		"category": "one-shot",
+		"packName": "Factory Synths",
+		"tags": [
+			"short pluck",
+			"c5"
+		]
+	},
+	{
+		"file": "melodic/Bell-Pluck-C4.wav",
+		"name": "Bell Pluck C4",
+		"category": "one-shot",
+		"packName": "Factory Synths",
+		"tags": [
+			"bell pluck",
+			"c4"
+		]
+	},
+	{
+		"file": "melodic/Bell-Pluck-C5.wav",
+		"name": "Bell Pluck C5",
+		"category": "one-shot",
+		"packName": "Factory Synths",
+		"tags": [
+			"bell pluck",
+			"c5"
+		]
+	},
+	{
+		"file": "melodic/Guitar-Pluck-C4.wav",
+		"name": "Guitar Pluck C4",
+		"category": "one-shot",
+		"packName": "Factory Synths",
+		"tags": [
+			"guitar pluck",
+			"c4"
+		]
+	},
+	{
+		"file": "melodic/Electric-Piano-C4.wav",
+		"name": "Electric Piano C4",
+		"category": "one-shot",
+		"packName": "Factory Synths",
+		"tags": [
+			"electric piano",
+			"c4"
+		]
+	},
+	{
+		"file": "melodic/Electric-Piano-C5.wav",
+		"name": "Electric Piano C5",
+		"category": "one-shot",
+		"packName": "Factory Synths",
+		"tags": [
+			"electric piano",
+			"c5"
+		]
+	},
+	{
+		"file": "melodic/Organ-C4.wav",
+		"name": "Organ C4",
+		"category": "one-shot",
+		"packName": "Factory Synths",
+		"tags": [
+			"organ",
+			"c4"
+		]
+	},
+	{
+		"file": "melodic/Clav-C4.wav",
+		"name": "Clav C4",
+		"category": "one-shot",
+		"packName": "Factory Synths",
+		"tags": [
+			"clav",
+			"c4"
+		]
+	},
+	{
+		"file": "melodic/Warm-Pad-C4.wav",
+		"name": "Warm Pad C4",
+		"category": "pad",
+		"packName": "Factory Synths",
+		"tags": [
+			"warm pad",
+			"c4"
+		]
+	},
+	{
+		"file": "melodic/String-Pad-C4.wav",
+		"name": "String Pad C4",
+		"category": "pad",
+		"packName": "Factory Synths",
+		"tags": [
+			"string pad",
+			"c4"
+		]
+	},
+	{
+		"file": "sfx/Riser-Saw-2s.wav",
+		"name": "Riser Saw 2s",
+		"category": "fx",
+		"packName": "Factory SFX",
+		"tags": [
+			"riser",
+			"sfx"
+		]
+	},
+	{
+		"file": "sfx/Riser-Saw-4s.wav",
+		"name": "Riser Saw 4s",
+		"category": "fx",
+		"packName": "Factory SFX",
+		"tags": [
+			"riser",
+			"sfx"
+		]
+	},
+	{
+		"file": "sfx/Riser-Square-2s.wav",
+		"name": "Riser Square 2s",
+		"category": "fx",
+		"packName": "Factory SFX",
+		"tags": [
+			"riser",
+			"sfx"
+		]
+	},
+	{
+		"file": "sfx/Riser-Sine-Slow.wav",
+		"name": "Riser Sine Slow",
+		"category": "fx",
+		"packName": "Factory SFX",
+		"tags": [
+			"riser",
+			"sfx"
+		]
+	},
+	{
+		"file": "sfx/Riser-Noise-2s.wav",
+		"name": "Riser Noise 2s",
+		"category": "fx",
+		"packName": "Factory SFX",
+		"tags": [
+			"riser",
+			"sfx"
+		]
+	},
+	{
+		"file": "sfx/Downer-Saw-2s.wav",
+		"name": "Downer Saw 2s",
+		"category": "fx",
+		"packName": "Factory SFX",
+		"tags": [
+			"downer",
+			"sfx"
+		]
+	},
+	{
+		"file": "sfx/Downer-Square-2s.wav",
+		"name": "Downer Square 2s",
+		"category": "fx",
+		"packName": "Factory SFX",
+		"tags": [
+			"downer",
+			"sfx"
+		]
+	},
+	{
+		"file": "sfx/Downer-Sine-3s.wav",
+		"name": "Downer Sine 3s",
+		"category": "fx",
+		"packName": "Factory SFX",
+		"tags": [
+			"downer",
+			"sfx"
+		]
+	},
+	{
+		"file": "sfx/Impact-Low.wav",
+		"name": "Impact Low",
+		"category": "fx",
+		"packName": "Factory SFX",
+		"tags": [
+			"impact",
+			"sfx"
+		]
+	},
+	{
+		"file": "sfx/Impact-Mid.wav",
+		"name": "Impact Mid",
+		"category": "fx",
+		"packName": "Factory SFX",
+		"tags": [
+			"impact",
+			"sfx"
+		]
+	},
+	{
+		"file": "sfx/Impact-High.wav",
+		"name": "Impact High",
+		"category": "fx",
+		"packName": "Factory SFX",
+		"tags": [
+			"impact",
+			"sfx"
+		]
+	},
+	{
+		"file": "sfx/Impact-Sub.wav",
+		"name": "Impact Sub",
+		"category": "fx",
+		"packName": "Factory SFX",
+		"tags": [
+			"impact",
+			"sfx"
+		]
+	},
+	{
+		"file": "sfx/Impact-Slam.wav",
+		"name": "Impact Slam",
+		"category": "fx",
+		"packName": "Factory SFX",
+		"tags": [
+			"impact",
+			"sfx"
+		]
+	},
+	{
+		"file": "sfx/Whoosh-Fast.wav",
+		"name": "Whoosh Fast",
+		"category": "fx",
+		"packName": "Factory SFX",
+		"tags": [
+			"whoosh",
+			"sfx"
+		]
+	},
+	{
+		"file": "sfx/Whoosh-Slow.wav",
+		"name": "Whoosh Slow",
+		"category": "fx",
+		"packName": "Factory SFX",
+		"tags": [
+			"whoosh",
+			"sfx"
+		]
+	},
+	{
+		"file": "sfx/Whoosh-Reverse.wav",
+		"name": "Whoosh Reverse",
+		"category": "fx",
+		"packName": "Factory SFX",
+		"tags": [
+			"whoosh",
+			"sfx"
+		]
+	},
+	{
+		"file": "sfx/Whoosh-Wide.wav",
+		"name": "Whoosh Wide",
+		"category": "fx",
+		"packName": "Factory SFX",
+		"tags": [
+			"whoosh",
+			"sfx"
+		]
+	},
+	{
+		"file": "sfx/UI-Click.wav",
+		"name": "UI Click",
+		"category": "fx",
+		"packName": "Factory SFX",
+		"tags": [
+			"ui",
+			"sfx"
+		]
+	},
+	{
+		"file": "sfx/UI-Blip.wav",
+		"name": "UI Blip",
+		"category": "fx",
+		"packName": "Factory SFX",
+		"tags": [
+			"ui",
+			"sfx"
+		]
+	},
+	{
+		"file": "sfx/UI-Error.wav",
+		"name": "UI Error",
+		"category": "fx",
+		"packName": "Factory SFX",
+		"tags": [
+			"ui",
+			"sfx"
+		]
+	},
+	{
+		"file": "sfx/UI-Success.wav",
+		"name": "UI Success",
+		"category": "fx",
+		"packName": "Factory SFX",
+		"tags": [
+			"ui",
+			"sfx"
+		]
+	},
+	{
+		"file": "sfx/UI-Notification.wav",
+		"name": "UI Notification",
+		"category": "fx",
+		"packName": "Factory SFX",
+		"tags": [
+			"ui",
+			"sfx"
+		]
+	},
+	{
+		"file": "sfx/Trans-Sweep-Up.wav",
+		"name": "Trans Sweep Up",
+		"category": "fx",
+		"packName": "Factory SFX",
+		"tags": [
+			"trans",
+			"sfx"
+		]
+	},
+	{
+		"file": "sfx/Trans-Sweep-Down.wav",
+		"name": "Trans Sweep Down",
+		"category": "fx",
+		"packName": "Factory SFX",
+		"tags": [
+			"trans",
+			"sfx"
+		]
+	},
+	{
+		"file": "sfx/Trans-Static-Burst.wav",
+		"name": "Trans Static Burst",
+		"category": "fx",
+		"packName": "Factory SFX",
+		"tags": [
+			"trans",
+			"sfx"
+		]
+	},
+	{
+		"file": "sfx/Trans-Tape-Stop.wav",
+		"name": "Trans Tape Stop",
+		"category": "fx",
+		"packName": "Factory SFX",
+		"tags": [
+			"trans",
+			"sfx"
+		]
+	},
+	{
+		"file": "sfx/Ambient-Hum-Low.wav",
+		"name": "Ambient Hum Low",
+		"category": "fx",
+		"packName": "Factory SFX",
+		"tags": [
+			"ambient",
+			"sfx"
+		]
+	},
+	{
+		"file": "sfx/Ambient-Wind.wav",
+		"name": "Ambient Wind",
+		"category": "fx",
+		"packName": "Factory SFX",
+		"tags": [
+			"ambient",
+			"sfx"
+		]
+	},
+	{
+		"file": "sfx/Ambient-Drone.wav",
+		"name": "Ambient Drone",
+		"category": "fx",
+		"packName": "Factory SFX",
+		"tags": [
+			"ambient",
+			"sfx"
+		]
+	},
+	{
+		"file": "sfx/Foley-Snap.wav",
+		"name": "Foley Snap",
+		"category": "fx",
+		"packName": "Factory SFX",
+		"tags": [
+			"foley",
+			"sfx"
+		]
+	},
+	{
+		"file": "sfx/Foley-Crackle.wav",
+		"name": "Foley Crackle",
+		"category": "fx",
+		"packName": "Factory SFX",
+		"tags": [
+			"foley",
+			"sfx"
+		]
+	},
+	{
+		"file": "sfx/Foley-Pop.wav",
+		"name": "Foley Pop",
+		"category": "fx",
+		"packName": "Factory SFX",
+		"tags": [
+			"foley",
+			"sfx"
+		]
+	},
+	{
+		"file": "sfx/Foley-Thud.wav",
+		"name": "Foley Thud",
+		"category": "fx",
+		"packName": "Factory SFX",
+		"tags": [
+			"foley",
+			"sfx"
+		]
+	},
+	{
+		"file": "sfx/Foley-Scratch.wav",
+		"name": "Foley Scratch",
+		"category": "fx",
+		"packName": "Factory SFX",
+		"tags": [
+			"foley",
+			"sfx"
+		]
+	},
+	{
+		"file": "sfx/Cinema-Boom.wav",
+		"name": "Cinema Boom",
+		"category": "fx",
+		"packName": "Factory SFX",
+		"tags": [
+			"cinema",
+			"sfx"
+		]
+	},
+	{
+		"file": "sfx/Cinema-Tension.wav",
+		"name": "Cinema Tension",
+		"category": "fx",
+		"packName": "Factory SFX",
+		"tags": [
+			"cinema",
+			"sfx"
+		]
+	},
+	{
+		"file": "sfx/Cinema-Hit.wav",
+		"name": "Cinema Hit",
+		"category": "fx",
+		"packName": "Factory SFX",
+		"tags": [
+			"cinema",
+			"sfx"
+		]
+	},
+	{
+		"file": "sfx/Glitch-Zap.wav",
+		"name": "Glitch Zap",
+		"category": "fx",
+		"packName": "Factory SFX",
+		"tags": [
+			"glitch",
+			"sfx"
+		]
+	},
+	{
+		"file": "sfx/Glitch-Stutter.wav",
+		"name": "Glitch Stutter",
+		"category": "fx",
+		"packName": "Factory SFX",
+		"tags": [
+			"glitch",
+			"sfx"
+		]
+	},
+	{
+		"file": "sfx/Glitch-Bit-Crush.wav",
+		"name": "Glitch Bit Crush",
+		"category": "fx",
+		"packName": "Factory SFX",
+		"tags": [
+			"glitch",
+			"sfx"
+		]
+	},
+	{
+		"file": "sfx/Glitch-Digital-Noise.wav",
+		"name": "Glitch Digital Noise",
+		"category": "fx",
+		"packName": "Factory SFX",
+		"tags": [
+			"glitch",
+			"sfx"
+		]
+	}
+]
